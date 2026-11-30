@@ -54,4 +54,3 @@ See `.env.example`. Never commit `.env`, `.env.local`, or `.env.development.loca
 
 - `src/assets/trade-previews/toke-jupiter-mobile.png` — used by `npm run process:trade-previews`, not shown on the live page
 - `three` + async `HeroMoonGlobe` — hero moon (heavy but intentional)
-- `@upstash/redis` — Vercel API snapshots only (not in the browser bundle)
